@@ -1,32 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="88" viewBox="0 0 900 88" role="img" aria-label="HRYVD Portfolio Footer">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-label="HRYVD Portfolio Footer">
   <title>HRYVD — hryvd.vercel.app</title>
+  
+  <style>
+    @keyframes twA { 0%,100% { opacity: 0.22; } 50% { opacity: 0.98; } }
+    @keyframes twB { 0%,100% { opacity: 0.92; } 50% { opacity: 0.18; } }
+    @keyframes twC { 0%,100% { opacity: 0.35; } 40% { opacity: 1.0; } 75% { opacity: 0.15; } }
+    @keyframes floatA { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(3.2px, -4.4px); } }
+    @keyframes floatB { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(-4.1px, 2.8px); } }
+    @keyframes floatC { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(2.6px, 3.8px); } }
+    @keyframes floatD { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(-3.4px, -3.2px); } }
+    @keyframes floatE { 0%,100% { transform: translate(0px, 0px); opacity: 0.55; } 50% { transform: translate(4.5px, -2.5px); opacity: 1; } }
+    @keyframes floatF { 0%,100% { transform: translate(0px, 0px); opacity: 0.95; } 50% { transform: translate(-2.8px, 4.2px); opacity: 0.45; } }
+    @keyframes shoot {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      8% { opacity: 0.85; }
+      28% { transform: translate(-260px, 115px); opacity: 0; }
+      100% { transform: translate(-260px, 115px); opacity: 0; }
+    }
+    .tw-a { animation: twA 3.2s ease-in-out infinite; }
+    .tw-b { animation: twB 4.7s ease-in-out infinite; }
+    .tw-c { animation: twC 6.4s ease-in-out infinite; }
+    .fl-0 { animation: floatA 4.6s ease-in-out infinite; }
+    .fl-1 { animation: floatB 5.4s ease-in-out infinite; }
+    .fl-2 { animation: floatC 6.2s ease-in-out infinite; }
+    .fl-3 { animation: floatD 4.9s ease-in-out infinite; }
+    .fl-4 { animation: floatE 3.9s ease-in-out infinite; }
+    .fl-5 { animation: floatF 5.8s ease-in-out infinite; }
+    .meteor { animation: shoot 9.5s linear infinite; }
+  </style>
   <defs>
     <linearGradient id="ft_edge" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
-      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.01"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="28%" stop-color="#BFD6FF" stop-opacity="0.025"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
     </linearGradient>
     <linearGradient id="ft_fill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0B0B10" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#050508" stop-opacity="0.94"/>
+      <stop offset="0%" stop-color="#0B0B11" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0.93"/>
     </linearGradient>
     <linearGradient id="ft_caustic" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#DCE8FF" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ft_rule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.09"/>
-      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="20%" stop-color="#CBD5E1" stop-opacity="0.11"/>
+      <stop offset="80%" stop-color="#CBD5E1" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="ft_ambient" cx="50%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ft_nebA" cx="22%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.085"/>
+      <stop offset="55%" stop-color="#475569" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ft_nebB" cx="78%" cy="70%" r="55%">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.075"/>
+      <stop offset="60%" stop-color="#334155" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient></defs>
-  <rect width="900" height="88" fill="#000000"/>
+  
+  <rect width="900" height="92" fill="#000000"/>
+  <rect width="900" height="92" fill="url(#ft_nebA)"/>
+  <rect width="900" height="92" fill="url(#ft_nebB)"/>
+  <g opacity="0.72">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 3,-2; 0,0" dur="18s" repeatCount="indefinite"/>
+    <g class="tw-a"><circle cx="346.8" cy="57.0" r="0.59" fill="#FFFFFF"/><circle cx="297.7" cy="67.1" r="1.01" fill="#CBD5E1"/><circle cx="209.8" cy="22.4" r="0.57" fill="#FFFFFF"/><circle cx="473.8" cy="74.9" r="1.29" fill="#CBD5E1"/><circle cx="708.5" cy="68.6" r="0.88" fill="#FFFFFF"/><circle cx="341.3" cy="19.6" r="1.04" fill="#CBD5E1"/><circle cx="436.8" cy="81.2" r="1.18" fill="#FFFFFF"/><circle cx="782.8" cy="25.7" r="0.70" fill="#CBD5E1"/><circle cx="265.4" cy="13.5" r="1.39" fill="#FFFFFF"/><circle cx="487.6" cy="20.4" r="0.46" fill="#CBD5E1"/><circle cx="527.6" cy="82.5" r="0.91" fill="#FFFFFF"/><circle cx="87.9" cy="56.1" r="0.55" fill="#CBD5E1"/></g>
+    <g class="tw-b"><circle cx="740.0" cy="15.0" r="0.97" fill="#E2E8F0"/><circle cx="407.8" cy="39.5" r="1.36" fill="#F8FAFC"/><circle cx="282.7" cy="16.6" r="0.95" fill="#E2E8F0"/><circle cx="428.4" cy="15.7" r="1.22" fill="#F8FAFC"/><circle cx="375.3" cy="75.1" r="0.67" fill="#E2E8F0"/><circle cx="396.4" cy="47.1" r="0.48" fill="#F8FAFC"/><circle cx="56.4" cy="35.7" r="0.91" fill="#E2E8F0"/><circle cx="671.3" cy="58.9" r="1.45" fill="#F8FAFC"/><circle cx="792.0" cy="70.0" r="0.46" fill="#E2E8F0"/><circle cx="306.0" cy="19.5" r="1.20" fill="#F8FAFC"/><circle cx="813.7" cy="40.0" r="0.78" fill="#E2E8F0"/><circle cx="517.7" cy="9.9" r="0.84" fill="#F8FAFC"/><path d="M633.4,57.4 Q633.4,60.8 636.7,60.8 Q633.4,60.8 633.4,64.2 Q633.4,60.8 630.0,60.8 Q633.4,60.8 633.4,57.4 Z" fill="#F1F5F9" opacity="0.85"/></g>
+    <g class="tw-c"><circle cx="268.9" cy="17.6" r="1.00" fill="#BFD6FF"/><circle cx="564.7" cy="25.6" r="0.97" fill="#FDE6D2"/><circle cx="870.3" cy="24.1" r="1.18" fill="#BFD6FF"/><circle cx="460.9" cy="48.9" r="1.04" fill="#FDE6D2"/><circle cx="528.7" cy="75.9" r="1.32" fill="#BFD6FF"/><circle cx="731.3" cy="42.0" r="1.27" fill="#FDE6D2"/><circle cx="139.8" cy="37.5" r="0.81" fill="#BFD6FF"/><circle cx="747.9" cy="13.0" r="0.56" fill="#FDE6D2"/><circle cx="96.7" cy="25.5" r="0.85" fill="#BFD6FF"/><circle cx="89.7" cy="49.7" r="1.07" fill="#FDE6D2"/><circle cx="489.5" cy="38.8" r="0.65" fill="#BFD6FF"/><circle cx="401.8" cy="7.4" r="1.02" fill="#FDE6D2"/><path d="M184.8,72.5 Q184.8,77.6 190.0,77.6 Q184.8,77.6 184.8,82.7 Q184.8,77.6 179.7,77.6 Q184.8,77.6 184.8,72.5 Z" fill="#F1F5F9" opacity="0.85"/></g>
+  </g>
   <rect x="24" y="8" width="852" height="1" fill="url(#ft_rule)"/>
   <line x1="24" y1="14" x2="24" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="48" y1="14" x2="48" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="72" y1="14" x2="72" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="96" y1="14" x2="96" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="120" y1="14" x2="120" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="144" y1="14" x2="144" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="168" y1="14" x2="168" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="192" y1="14" x2="192" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="216" y1="14" x2="216" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="240" y1="14" x2="240" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="264" y1="14" x2="264" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="288" y1="14" x2="288" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="312" y1="14" x2="312" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="336" y1="14" x2="336" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="360" y1="14" x2="360" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="384" y1="14" x2="384" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="408" y1="14" x2="408" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="432" y1="14" x2="432" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="456" y1="14" x2="456" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="480" y1="14" x2="480" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="504" y1="14" x2="504" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="528" y1="14" x2="528" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="552" y1="14" x2="552" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="576" y1="14" x2="576" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="600" y1="14" x2="600" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="624" y1="14" x2="624" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="648" y1="14" x2="648" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="672" y1="14" x2="672" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="696" y1="14" x2="696" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="720" y1="14" x2="720" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="744" y1="14" x2="744" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="768" y1="14" x2="768" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="792" y1="14" x2="792" y2="19" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="816" y1="14" x2="816" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="840" y1="14" x2="840" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/><line x1="864" y1="14" x2="864" y2="16" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/>
   <path d="M24,48 H32 M28,44 V52" stroke="#71717A" stroke-width="0.9" stroke-opacity="0.65" fill="none"/>
@@ -34,5 +81,5 @@
   <rect x="638" y="34" width="238" height="26" rx="13" fill="#08080D"/>
   <rect x="638.5" y="34.5" width="237" height="25" rx="12.5" fill="none" stroke="url(#ft_edge)" stroke-width="0.85"/>
   <text x="757" y="50.5" text-anchor="middle" fill="#D4D4D8" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.1">PORTFOLIO · hryvd.vercel.app &#8599;</text>
-  <text x="450" y="74" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="2">FULL STACK SOFTWARE ENGINEER  ·  AI ENGINEER  ·  ML ENGINEER  ·  BS COMPUTER ENGINEERING</text>
+  <text x="450" y="76" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="2">FULL STACK SOFTWARE ENGINEER  ·  AI ENGINEER  ·  ML ENGINEER  ·  BS COMPUTER ENGINEERING</text>
 </svg>
