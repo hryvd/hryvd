@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225" height="90" viewBox="0 0 225 90" role="img" aria-label="INSTAGRAM link: @_HRYVD_"><title>INSTAGRAM link: @_HRYVD_</title><defs><pattern id="grid" x="15" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".03"/></pattern><filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><path id="c0" d="M390 0H30V140H120V560H30V700H390V560H300V140H390Z"/><path id="c2" d="M670 0H480L240 420V0H60V700H250L490 280V700H670Z"/><path id="c4" d="M39 145Q313 130 410 130Q433 130 446.5 143.5Q460 157 460 180V270H230Q125 270 77.5 317.5Q30 365 30 470V500Q30 605 77.5 652.5Q125 700 230 700H581V560H270Q210 560 210 500V480Q210 420 270 420H450Q548 420 594.0 374.0Q640 328 640 230V180Q640 82 594.0 36.0Q548 -10 450 -10Q399 -10 342 -8L250 -4Q148 1 39 10Z"/><path id="c6" d="M400 0H220V560H10V700H610V560H400Z"/><path id="c8" d="M185 0H-10L255 700H455L720 0H525L480 125H230ZM275 255H435L355 490Z"/><path id="c10" d="M660 15Q426 -10 230 -10Q132 -10 86.0 36.0Q40 82 40 180V500Q40 605 87.5 652.5Q135 700 240 700H600V560H280Q220 560 220 500V180Q220 157 233.5 143.5Q247 130 270 130Q385 130 480 135V280H350V400H660Z"/><path id="c12" d="M60 700H480Q585 700 632.5 652.5Q680 605 680 500V410Q680 327 652.5 281.0Q625 235 565 220L690 0H495L380 210H240V0H60ZM500 500Q500 560 440 560H240V350H440Q500 350 500 410Z"/><path id="c14" d="M660 390 520 140H380L240 390V0H60V700H250L450 330L650 700H840V0H660Z"/><path id="c16" d="M650 10Q437 -10 260 -10Q154 -10 97.0 47.0Q40 104 40 210V490Q40 596 97.0 653.0Q154 710 260 710H580Q655 710 697.5 667.5Q740 625 740 550V180H600L590 230Q546 199 503.0 184.5Q460 170 430 170H410Q342 170 301.0 211.0Q260 252 260 320V355Q260 423 301.0 464.0Q342 505 410 505H580V535Q580 554 567.0 567.0Q554 580 535 580H270Q240 580 220.0 560.0Q200 540 200 510V190Q200 160 220.0 140.0Q240 120 270 120Q399 120 650 135ZM480 305Q523 305 580 325V380H465Q450 380 440.0 370.0Q430 360 430 345V340Q430 325 440.0 315.0Q450 305 465 305Z"/><path id="c18" d="M30 -190V-50H440V-190Z"/><path id="c20" d="M670 0H490V285H240V0H60V700H240V425H490V700H670Z"/><path id="c22" d="M-20 700H170L335 360L500 700H690L425 185V0H245V185Z"/><path id="c24" d="M355 210 525 700H720L455 0H255L-10 700H185Z"/><path id="c26" d="M450 700Q563 700 621.5 641.5Q680 583 680 470V230Q680 117 621.5 58.5Q563 0 450 0H60V700ZM500 470Q500 560 410 560H240V140H410Q500 140 500 230Z"/></defs><rect width="225" height="90" fill="#0A0A0A"/><rect width="225" height="90" fill="url(#grid)"/><rect x="24" y="22" width="46" height="46" fill="#0F0F0F" stroke="#FF1E1E" stroke-width="1.5"/><path transform="translate(35.0 33.0) scale(1.0000)" d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z" fill="#F2F2F2"/><g transform="matrix(0.01400 0 0 -0.01400 84.00 42.00)" fill="#F2F2F2" ><use xlink:href="#c0" x="0.0"/><use xlink:href="#c2" x="562.9"/><use xlink:href="#c4" x="1435.7"/><use xlink:href="#c6" x="2248.6"/><use xlink:href="#c8" x="3011.4"/><use xlink:href="#c10" x="3864.3"/><use xlink:href="#c12" x="4707.1"/><use xlink:href="#c8" x="5570.0"/><use xlink:href="#c14" x="6422.9"/></g><g transform="matrix(0.00950 0 0 -0.00950 84.00 62.00)" fill="#FF1E1E" ><use xlink:href="#c16" x="0.0"/><use xlink:href="#c18" x="980.5"/><use xlink:href="#c20" x="1661.1"/><use xlink:href="#c12" x="2601.6"/><use xlink:href="#c22" x="3532.1"/><use xlink:href="#c24" x="4412.6"/><use xlink:href="#c26" x="5333.2"/><use xlink:href="#c18" x="6263.7"/></g><path d="M201 38l8 7-8 7" fill="none" stroke="#FF1E1E" stroke-width="2.4"/><rect x="0" y="87" width="225" height="3" fill="#FF1E1E" opacity=".9"/><rect x="224" y="14" width="1" height="62" fill="#3A3A3A"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="92" viewBox="0 0 225 92" role="img" aria-label="INSTAGRAM: @_hryvd_">
+  <title>INSTAGRAM — @_hryvd_</title>
+  <defs>
+    <linearGradient id="cm_edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="cm_fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B10" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="cm_caustic" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cm_rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cm_ambient" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient></defs>
+  <rect width="225" height="92" fill="#000000"/>
+  
+    <rect x="6" y="6" width="213" height="80" rx="16" fill="url(#cm_fill)"/>
+    <rect x="6" y="6" width="213" height="80" rx="16" fill="url(#cm_ambient)"/>
+    <rect x="6.5" y="6.5" width="212" height="79" rx="16" fill="none" stroke="url(#cm_edge)" stroke-width="1"/>
+    <rect x="30" y="84.8" width="165" height="1" fill="url(#cm_caustic)" opacity="0.55"/>
+  <path d="M203.4,20 H208.6 M206,17.4 V22.6" stroke="#71717A" stroke-width="0.9" stroke-opacity="0.45" fill="none"/>
+  <rect x="14" y="25" width="36" height="36" rx="10" fill="#0E0E15"/>
+  <rect x="14.5" y="25.5" width="35" height="35" rx="9.5" fill="none" stroke="url(#cm_edge)" stroke-width="0.8"/>
+  <g transform="translate(22, 33)" fill="none" stroke="#E4E4E7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="16" height="16" rx="4.5"/><circle cx="10" cy="10" r="3.6"/><circle cx="14.5" cy="5.5" r="0.8" fill="#E4E4E7"/>
+  </g>
+  <text x="60" y="37" fill="#71717A" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" letter-spacing="1.5">02 // INSTAGRAM</text>
+  <text x="60" y="56" fill="#F4F4F5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">@_hryvd_</text>
+</svg>
